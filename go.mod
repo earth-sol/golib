@@ -5,7 +5,7 @@ go 1.21
 require (
 	github.com/Azure/go-ntlmssp v0.0.0-20221128193559-754e69321358
 	github.com/golang/snappy v0.0.4
-	github.com/stretchr/testify v1.9.0
+	github.com/stretchr/testify v1.10.0
 	github.com/xtaci/kcp-go/v5 v5.6.8
 	golang.org/x/crypto v0.22.0
 	golang.org/x/net v0.24.0
