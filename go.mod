@@ -1,6 +1,7 @@
 module github.com/earth-sol/golib
 
 go 1.24.0
+toolchain go1.23.6
 
 require (
 	github.com/Azure/go-ntlmssp v0.0.0-20221128193559-754e69321358
