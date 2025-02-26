@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        go: [ '1.21', '1.22' ]
+        go: [ '1.24' ]
     name: Go ${{ matrix.go }} Test
     steps:
     - uses: actions/checkout@v4
